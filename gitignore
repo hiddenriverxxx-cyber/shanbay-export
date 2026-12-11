@@ -1,0 +1,13 @@
+# 个人学习数据，不要公开上传
+shanbay_words.json
+shanbay_words.csv
+*.csv
+*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
